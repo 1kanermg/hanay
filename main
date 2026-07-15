@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Название вашего видео</title>
+    <style>
+        :root {
+            --bg-color: #0f0f11;
+            --text-color: #f1f1f1;
+            --accent-color: #e50914;
+            --secondary-text: #a1a1aa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 20px 5%;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 5%;
+        }
+
+        .video-container {
+            width: 100%;
+            max-width: 1000px;
+            background-color: #000;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+        }
+
+        /* Делаем видео адаптивным */
+        video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .video-info {
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .video-title {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .video-meta {
+            color: var(--secondary-text);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .video-description {
+            font-size: 16px;
+            color: #d1d5db;
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--secondary-text);
+            font-size: 14px;
+            margin-top: auto;
+        }
+
+        @media (max-width: 768px) {
+            .video-title {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">MyVideoSite</a>
+    </header>
+
+    <main>
+        <!-- Контейнер с видео -->
+        <div class="video-container">
+            <video controls poster="https://via.placeholder.com/1000x562.png?text=Обложка+Видео">
+                <!-- Укажите путь к вашему видео в атрибуте src -->
+                <source src="vash_fayl_video.mp4" type="video/mp4">
+                Ваш браузер не поддерживает тег video.
+            </video>
+        </div>
+
+        <!-- Информация о видео -->
+        <div class="video-info">
+            <h1 class="video-title">Захватывающее путешествие в горы</h1>
+            <div class="video-meta">
+                <span>📅 14 Июля 2026</span>
+                <span>👁️ 1,234 просмотра</span>
+            </div>
+            <div class="video-description">
+                <p>В этом видео мы отправимся в невероятное путешествие по горным вершинам. Не забудьте поставить высокое качество в плеере, чтобы насладиться пейзажами!</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 MyVideoSite. Все права защищены.
+    </footer>
+
+</body>
+</html>
